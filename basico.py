@@ -54,6 +54,7 @@ while contador < 3:
 def saludar(persona):
     """Esta función recibe un nombre y saluda."""
     print("Hola,", persona, "¡bienvenido a Python!")
+
 saludar(usuario) # Llamada a la función
 # ----------------------------------------------------
 # LISTAS (colecciones de datos)
